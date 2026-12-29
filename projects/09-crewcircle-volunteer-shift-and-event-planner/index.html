@@ -1,0 +1,54 @@
+<!-- index.html - Supplies CrewCircle's page metadata and React mount point. -->
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- These labels identify the project in browser tabs and search previews. -->
+        <title>CrewCircle | Volunteer Shift and Event Planner</title>
+        <meta
+            name="description"
+            content="Plan community events, organize volunteer shifts, and see where coverage is still needed."
+        />
+        <meta name="author" content="Ashish Ranjan" />
+        <meta name="robots" content="index, follow" />
+        <meta name="theme-color" content="#f5f7f5" />
+
+        <!-- Keep the shared project favicon and preview artwork unchanged. -->
+        <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+        <!-- Social cards use the shared public preview image. -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="CrewCircle" />
+        <meta
+            property="og:title"
+            content="CrewCircle | Volunteer Shift and Event Planner"
+        />
+        <meta
+            property="og:description"
+            content="A volunteer coordination demo for community event organizers."
+        />
+        <meta property="og:image" content="/preview.png" />
+
+        <!-- Twitter card metadata uses the same approved shared preview artwork. -->
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta
+            name="twitter:title"
+            content="CrewCircle | Volunteer Shift and Event Planner"
+        />
+        <meta
+            name="twitter:description"
+            content="Plan community events, organize volunteer shifts, and track coverage."
+        />
+        <meta name="twitter:image" content="/preview.png" />
+    </head>
+
+    <body>
+        <!-- React mounts the routed application into this element. -->
+        <div id="root"></div>
+
+        <!-- Vite loads the React application entry from src/main.jsx. -->
+        <script type="module" src="/src/main.jsx"></script>
+    </body>
+</html>

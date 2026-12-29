@@ -1,0 +1,61 @@
+<!-- index.html: Defines the page metadata and the React mounting element. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Core metadata describes the accessible operations demo. -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>QueuePoint | Base UI Operations Workbench</title>
+
+    <meta
+      name="description"
+      content="A fictional internal request workbench showing accessible, unstyled Base UI components in practical operations workflows."
+    />
+    <meta name="author" content="Ashish Ranjan" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#f4f7f5" />
+
+    <!-- Use the shared repository favicon and preview image. -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+    <!-- Open Graph metadata uses the shared preview image. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="QueuePoint" />
+    <meta
+      property="og:title"
+      content="QueuePoint | Base UI Operations Workbench"
+    />
+    <meta
+      property="og:description"
+      content="Explore accessible request workflows built with unstyled Base UI components."
+    />
+        <meta
+            property="og:image"
+            content="https://12-base-ui-accessible-operations-wo.vercel.app/preview.png"
+        />
+
+    <!-- Twitter metadata shares the same repository preview image. -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="QueuePoint | Base UI Operations Workbench"
+    />
+    <meta
+      name="twitter:description"
+      content="Explore accessible request workflows built with unstyled Base UI components."
+    />
+        <meta
+            name="twitter:image"
+            content="https://12-base-ui-accessible-operations-wo.vercel.app/preview.png"
+        />
+  </head>
+
+  <body>
+    <!-- React renders the complete workbench inside this element. -->
+    <div id="root"></div>
+
+    <!-- Vite loads the router entry and its global styles. -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

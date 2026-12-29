@@ -1,0 +1,50 @@
+<!-- File: index.html -->
+<!-- Use: Provide the browser's starting document before React renders the app. -->
+<!-- Work: Defines page metadata, the favicon, the React mount point, and the Vite entry script. -->
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- Basic page settings help browsers display the app at the right size. -->
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- The title appears in the browser tab and search results. -->
+        <title>Workloom | Team Workspace</title>
+
+        <!-- These standard metadata values describe the page to browsers and search engines. -->
+        <meta name="description" content="A team workspace for managing people, access, and day-to-day operations." />
+        <meta name="author" content="Ashish Ranjan" />
+        <meta name="robots" content="index, follow" />
+        <meta name="theme-color" content="#ffffff" />
+
+        <!-- Browser tab icon, using the project's local logo asset. -->
+        <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+        <!-- Open Graph metadata controls the preview when the site is shared on many platforms. -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Workloom" />
+        <meta property="og:title" content="Workloom | Team Workspace" />
+        <meta
+            property="og:description"
+            content="A team workspace for managing people, access, and day-to-day operations."
+        />
+        <meta property="og:image" content="/preview.png" />
+
+        <!-- Twitter Card metadata controls the preview when the site is shared on Twitter or X. -->
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Workloom | Team Workspace" />
+        <meta
+            name="twitter:description"
+            content="A team workspace for managing people, access, and day-to-day operations."
+        />
+        <meta name="twitter:image" content="/preview.png" />
+    </head>
+
+    <body>
+        <!-- React mounts the whole application inside this element. -->
+        <div id="root"></div>
+
+        <!-- Vite loads the React entry file and builds its imported modules. -->
+        <script type="module" src="/src/main.jsx"></script>
+    </body>
+</html>

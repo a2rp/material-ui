@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f6f7fb"/>
+  <rect x="0" y="0" width="1200" height="94" fill="#fff"/>
+  <path d="M0 93h1200" stroke="#e6e8ef"/>
+  <rect x="62" y="24" width="48" height="48" rx="14" fill="#5b52d6"/>
+  <rect x="72" y="38" width="28" height="24" rx="5" fill="#fff"/>
+  <path d="M79 34v7m14-7v7m-21 5h28m-14 5v10m-5-5h10" stroke="#5b52d6" stroke-linecap="round" stroke-width="3"/>
+  <text x="128" y="54" fill="#282642" font-family="Arial, sans-serif" font-size="26" font-weight="700">CareSlot</text>
+  <text x="64" y="212" fill="#5b52d6" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">CLINIC APPOINTMENT DESK</text>
+  <text x="64" y="285" fill="#25283c" font-family="Arial, sans-serif" font-size="52" font-weight="700">Care for the day,</text>
+  <text x="64" y="347" fill="#25283c" font-family="Arial, sans-serif" font-size="52" font-weight="700">in one clear schedule.</text>
+  <text x="66" y="400" fill="#777e92" font-family="Arial, sans-serif" font-size="20">Appointments, patient records, and provider availability</text>
+  <text x="66" y="430" fill="#777e92" font-family="Arial, sans-serif" font-size="20">for the Willow Creek Clinic.</text>
+  <rect x="760" y="170" width="380" height="340" rx="20" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+  <text x="795" y="218" fill="#30354b" font-family="Arial, sans-serif" font-size="21" font-weight="700">Today's schedule</text>
+  <text x="795" y="246" fill="#9298a9" font-family="Arial, sans-serif" font-size="13">Patient visits and care team schedule</text>
+  <g font-family="Arial, sans-serif">
+    <text x="795" y="300" fill="#565b70" font-size="14">9:00 AM</text><circle cx="878" cy="294" r="17" fill="#eeedff"/><text x="867" y="299" fill="#5b52d6" font-size="10" font-weight="700">AJ</text><text x="910" y="291" fill="#454a60" font-size="14" font-weight="700">Amara Johnson</text><text x="910" y="310" fill="#9298a9" font-size="11">Primary care visit</text>
+    <path d="M795 331h310" stroke="#f0f1f5"/>
+    <text x="795" y="367" fill="#565b70" font-size="14">10:15 AM</text><circle cx="878" cy="361" r="17" fill="#e3f5ef"/><text x="867" y="366" fill="#14846d" font-size="10" font-weight="700">SG</text><text x="910" y="358" fill="#454a60" font-size="14" font-weight="700">Sofia Garcia</text><text x="910" y="377" fill="#9298a9" font-size="11">Cardiology consultation</text>
+    <path d="M795 398h310" stroke="#f0f1f5"/>
+    <text x="795" y="434" fill="#565b70" font-size="14">1:30 PM</text><circle cx="878" cy="428" r="17" fill="#fff4dc"/><text x="867" y="433" fill="#bd7e17" font-size="10" font-weight="700">MC</text><text x="910" y="425" fill="#454a60" font-size="14" font-weight="700">Maya Chen</text><text x="910" y="444" fill="#9298a9" font-size="11">Skin consultation</text>
+  </g>
+  <rect x="64" y="483" width="206" height="48" rx="10" fill="#5b52d6"/>
+  <text x="91" y="513" fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="700">Explore clinic desk</text>
+</svg>

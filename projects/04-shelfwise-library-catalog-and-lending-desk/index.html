@@ -1,0 +1,39 @@
+<!-- File: index.html
+     Purpose: Describe the page in browser tabs and provide the element where React starts. -->
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- Tell browsers how to read text and size the page on phones. -->
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- These details name the library app in search and link previews. -->
+        <title>Shelfwise | Library catalog and lending desk</title>
+        <meta name="description" content="A friendly library catalog and lending desk demo built with React and Material UI." />
+        <meta name="author" content="Ashish Ranjan" />
+        <meta name="theme-color" content="#24634c" />
+
+        <!-- Use the shared starter favicon and social preview for every project. -->
+        <link rel="icon" href="/favicon.ico" />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Shelfwise" />
+        <meta property="og:title" content="Shelfwise | Library catalog and lending desk" />
+        <meta property="og:description" content="Browse a library catalog, manage loans, and learn how the app is built." />
+        <meta property="og:image" content="/preview.png" />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Shelfwise | Library catalog and lending desk" />
+        <meta name="twitter:description" content="Browse a library catalog, manage loans, and learn how the app is built." />
+        <meta name="twitter:image" content="/preview.png" />
+    </head>
+
+    <body>
+        <!-- React renders the entire app inside this root element. -->
+        <div id="root"></div>
+
+        <!-- Vite loads the app entry file, which starts React and the router. -->
+        <script type="module" src="/src/main.jsx"></script>
+    </body>
+</html>

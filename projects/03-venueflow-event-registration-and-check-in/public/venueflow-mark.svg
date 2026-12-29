@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">VenueFlow mark</title>
+  <rect width="48" height="48" rx="14" fill="#5546d8"/>
+  <path d="M14 16.5h20M16.5 12v9M31.5 12v9M14 21h20v16H14z" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/>
+  <path d="m20 28 3 3 6-7" fill="none" stroke="#a8f0d7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"/>
+</svg>

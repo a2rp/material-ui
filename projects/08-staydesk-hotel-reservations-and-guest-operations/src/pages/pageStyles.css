@@ -1,0 +1,1346 @@
+/* Page-level styles use a compact hotel-desk rhythm with clear status colors. */
+.page-stack {
+    display: grid;
+    gap: 24px;
+}
+.page-heading-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+}
+.eyebrow {
+    display: block;
+    margin-bottom: 8px;
+    color: #72867c;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+.page-title.MuiTypography-root {
+    margin: 0;
+    color: #1d332b;
+    font-size: clamp(26px, 3vw, 34px);
+    font-weight: 620;
+    letter-spacing: -0.035em;
+    line-height: 1.16;
+}
+.page-description.MuiTypography-root {
+    margin-top: 8px;
+    color: #74827b;
+    font-size: 15px;
+    line-height: 1.55;
+}
+.primary-button.MuiButton-root {
+    min-height: 42px;
+    padding: 0 16px;
+    border-radius: 7px;
+    background: #26765d;
+    box-shadow: none;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: none;
+    white-space: nowrap;
+}
+.primary-button.MuiButton-root:hover {
+    background: #1d634d;
+    box-shadow: none;
+}
+.text-button.MuiButton-root {
+    padding: 6px 8px;
+    color: #26765d;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: none;
+    white-space: nowrap;
+}
+.secondary-action.MuiButton-root {
+    min-height: 40px;
+    padding: 0 13px;
+    border: 1px solid #d7e3dc;
+    color: #316f58;
+    font-size: 12px;
+    text-transform: none;
+    white-space: nowrap;
+}
+.secondary-action.MuiButton-root:hover {
+    border-color: #98b9a8;
+    background: #f5f9f6;
+}
+.metric-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+.metric-card.MuiCard-root,
+.panel-card.MuiCard-root,
+.room-card.MuiCard-root {
+    border-color: #dde6e1;
+    border-radius: 11px;
+    box-shadow: 0 2px 7px #294a3810;
+}
+.metric-card .MuiCardContent-root {
+    display: flex;
+    min-height: 122px;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 17px;
+}
+.metric-icon {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 10px;
+}
+.tone-blue {
+    background: #eaf2fb;
+    color: #4b79a7;
+}
+.tone-green {
+    background: #e8f3ed;
+    color: #438266;
+}
+.tone-amber {
+    background: #fbf1e3;
+    color: #b67c35;
+}
+.tone-purple {
+    background: #f1ecf7;
+    color: #8973a7;
+}
+.metric-copy {
+    display: grid;
+    min-width: 0;
+    gap: 4px;
+}
+.metric-copy .MuiTypography-body2 {
+    color: #64746c;
+    font-size: 12px;
+}
+.metric-value.MuiTypography-root {
+    color: #20362d;
+    font-size: 25px;
+    font-weight: 650;
+    line-height: 1.1;
+}
+.muted-copy.MuiTypography-root {
+    color: #829089;
+    font-size: 11px;
+    line-height: 1.45;
+}
+.overview-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(300px, 0.85fr);
+    gap: 16px;
+}
+.panel-card .MuiCardContent-root {
+    padding: 20px;
+}
+.section-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 15px;
+}
+.section-heading h2.MuiTypography-root,
+.guide-section-title h2.MuiTypography-root {
+    color: #263b32;
+    font-size: 17px;
+    font-weight: 620;
+    letter-spacing: -0.015em;
+}
+.section-heading .muted-copy.MuiTypography-root {
+    margin-top: 4px;
+}
+.arrival-list {
+    display: grid;
+}
+.arrival-row {
+    display: grid;
+    min-height: 64px;
+    grid-template-columns: 38px minmax(150px, 1fr) minmax(165px, 1.1fr) auto;
+    align-items: center;
+    gap: 11px;
+    border-top: 1px solid #edf1ee;
+}
+.guest-avatar {
+    display: grid;
+    width: 36px;
+    height: 36px;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 50%;
+    background: #edf3ee;
+    color: #4d7763;
+    font-size: 11px;
+    font-weight: 650;
+}
+.arrival-guest,
+.arrival-room,
+.guest-cell > span:last-child {
+    display: grid;
+    min-width: 0;
+    gap: 3px;
+}
+.arrival-guest strong,
+.arrival-room strong {
+    overflow: hidden;
+    color: #33463d;
+    font-size: 12px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.arrival-guest span,
+.arrival-room span,
+.guest-cell small {
+    overflow: hidden;
+    color: #87938d;
+    font-size: 10px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.status-chip.MuiChip-root {
+    height: 23px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-size: 10px;
+}
+.status-chip .MuiChip-label {
+    padding: 0 9px;
+}
+.status-confirmed {
+    background: #edf4fe !important;
+    border-color: #dce8f8 !important;
+    color: #5277a1 !important;
+}
+.status-checked-in {
+    background: #e8f4ed !important;
+    border-color: #d2e9d9 !important;
+    color: #347451 !important;
+}
+.status-checked-out {
+    background: #f1f2f2 !important;
+    border-color: #e3e7e5 !important;
+    color: #67746e !important;
+}
+.status-cancelled {
+    background: #fff0ed !important;
+    border-color: #f3d9d3 !important;
+    color: #a56255 !important;
+}
+.status-ready {
+    background: #e8f4ed !important;
+    border-color: #d2e9d9 !important;
+    color: #347451 !important;
+}
+.status-occupied {
+    background: #eaf2fb !important;
+    border-color: #dae7f5 !important;
+    color: #4a7199 !important;
+}
+.status-cleaning {
+    background: #fbf2e5 !important;
+    border-color: #f0e1c6 !important;
+    color: #9c7035 !important;
+}
+.status-maintenance {
+    background: #f3eef7 !important;
+    border-color: #e7dced !important;
+    color: #826899 !important;
+}
+.empty-inline {
+    display: flex;
+    min-height: 88px;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #edf1ee;
+    color: #718179;
+    font-size: 13px;
+}
+.readiness-number {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin: 25px 0 12px;
+}
+.readiness-number strong {
+    color: #263b32;
+    font-size: 32px;
+    font-weight: 650;
+}
+.readiness-number span {
+    color: #75847d;
+    font-size: 12px;
+}
+.readiness-number b {
+    margin-left: auto;
+    color: #438266;
+    font-size: 12px;
+}
+.readiness-progress.MuiLinearProgress-root {
+    height: 8px;
+    border-radius: 5px;
+    background: #edf1ee;
+}
+.readiness-progress .MuiLinearProgress-bar {
+    border-radius: 5px;
+    background: #438266;
+}
+.readiness-breakdown {
+    display: grid;
+    gap: 10px;
+    margin: 17px 0 20px;
+}
+.readiness-breakdown div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #74827b;
+    font-size: 11px;
+}
+.readiness-breakdown strong {
+    margin-left: auto;
+    color: #405349;
+}
+.legend-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+}
+.dot-ready {
+    background: #438266;
+}
+.dot-cleaning {
+    background: #cc9849;
+}
+.dot-maintenance {
+    background: #987fb4;
+}
+.outlined-link.MuiButton-root {
+    min-height: 38px;
+    width: 100%;
+    justify-content: space-between;
+    border: 1px solid #d7e3dc;
+    color: #34785d;
+    font-size: 12px;
+    text-transform: none;
+}
+.outlined-link.MuiButton-root:hover {
+    border-color: #9db9aa;
+    background: #f7faf8;
+}
+.dashboard-bottom-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 0.85fr);
+    gap: 16px;
+}
+.section-icon {
+    color: #6c8477;
+}
+.checklist-row {
+    display: flex;
+    min-height: 57px;
+    align-items: center;
+    gap: 11px;
+    border-top: 1px solid #edf1ee;
+}
+.task-icon {
+    display: grid;
+    width: 32px;
+    height: 32px;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 8px;
+    background: #eff4f0;
+    color: #4c7964;
+}
+.checklist-row div {
+    display: grid;
+    min-width: 0;
+    gap: 3px;
+}
+.checklist-row strong {
+    color: #3b4b43;
+    font-size: 11px;
+    font-weight: 600;
+}
+.checklist-row small {
+    color: #89958f;
+    font-size: 10px;
+}
+.checklist-row .MuiChip-root {
+    height: 22px;
+    margin-left: auto;
+    background: #f5f7f5;
+    color: #708078;
+    font-size: 9px;
+}
+.welcome-card.MuiCard-root {
+    position: relative;
+    overflow: hidden;
+    border: 0;
+    border-radius: 11px;
+    background: #eaf3ee;
+    color: #375c49;
+}
+.welcome-card .MuiCardContent-root {
+    position: relative;
+    z-index: 1;
+    padding: 21px;
+}
+.welcome-kicker {
+    color: #688b76;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+.welcome-card h2.MuiTypography-root {
+    max-width: 320px;
+    margin-top: 9px;
+    color: #244a37;
+    font-size: 19px;
+    font-weight: 620;
+    line-height: 1.3;
+}
+.welcome-card p.MuiTypography-root {
+    max-width: 370px;
+    margin-top: 8px;
+    color: #668071;
+    font-size: 12px;
+    line-height: 1.55;
+}
+.welcome-actions {
+    margin-top: 18px;
+}
+.welcome-actions .MuiButton-root {
+    font-size: 11px;
+    text-transform: none;
+}
+.welcome-actions .MuiButton-contained {
+    background: #31765a;
+    box-shadow: none;
+}
+.welcome-decoration {
+    position: absolute;
+    right: 18px;
+    bottom: -30px;
+    color: #31765a12;
+    font-size: 150px;
+}
+.date-caption.MuiTypography-root {
+    color: #97a19c;
+    font-size: 10px;
+    text-align: right;
+}
+
+.table-panel.MuiPaper-root {
+    overflow: visible;
+    border-color: #dde6e1;
+    border-radius: 11px;
+    box-shadow: 0 2px 7px #294a3810;
+}
+.table-tools {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 17px 18px 12px;
+}
+.search-field.MuiTextField-root {
+    min-width: 230px;
+    flex: 1;
+}
+.search-field .MuiOutlinedInput-root {
+    min-height: 42px;
+    padding-left: 11px;
+    background: #fff;
+    font-size: 12px;
+}
+.search-field .MuiOutlinedInput-input {
+    padding: 10px 10px;
+}
+.input-icon {
+    flex: 0 0 auto;
+    color: #82918a;
+}
+.filter-control.MuiFormControl-root {
+    width: 180px;
+}
+.filter-control .MuiOutlinedInput-root {
+    min-height: 42px;
+    font-size: 12px;
+}
+.table-summary {
+    display: flex;
+    justify-content: space-between;
+    padding: 3px 18px 13px;
+    color: #78867f;
+    font-size: 11px;
+}
+.reservation-table-wrap.MuiTableContainer-root {
+    overflow: visible;
+}
+.reservation-table {
+    min-width: 850px;
+}
+.reservation-table .MuiTableCell-root {
+    padding: 12px 14px;
+    border-color: #edf1ee;
+    color: #4c5c54;
+    font-size: 11px;
+    white-space: nowrap;
+}
+.reservation-table .MuiTableHead-root .MuiTableCell-root {
+    background: #f8faf8;
+    color: #77867f;
+    font-size: 10px;
+    font-weight: 650;
+}
+.reservation-table .MuiTableBody-root .MuiTableCell-root {
+    height: 67px;
+}
+.guest-cell {
+    display: flex;
+    min-width: 210px;
+    align-items: center;
+    gap: 10px;
+}
+.guest-cell > span:last-child strong {
+    color: #35483e;
+    font-size: 12px;
+    font-weight: 600;
+}
+.guest-cell .guest-avatar {
+    width: 34px;
+    height: 34px;
+}
+.reservation-table td small {
+    display: block;
+    margin-top: 3px;
+    color: #8a958f;
+    font-size: 10px;
+}
+.reservation-table td strong {
+    color: #43564b;
+    font-size: 11px;
+    font-weight: 600;
+}
+.stay-dates {
+    color: #4e5e55;
+}
+.inline-detail {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #687a70;
+}
+.row-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 1px;
+}
+.icon-action.MuiIconButton-root {
+    width: 32px;
+    height: 32px;
+    color: #75847d;
+}
+.icon-action.MuiIconButton-root:hover {
+    background: #f0f4f1;
+}
+.action-green.MuiIconButton-root {
+    color: #438266;
+}
+.action-blue.MuiIconButton-root {
+    color: #4e7ca6;
+}
+.action-red.MuiIconButton-root {
+    color: #ba6d61;
+}
+.table-footer {
+    display: flex;
+    min-height: 43px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 18px;
+    border-top: 1px solid #edf1ee;
+    color: #8a968f;
+    font-size: 10px;
+}
+.empty-table {
+    display: grid;
+    min-height: 160px;
+    place-content: center;
+    justify-items: center;
+    gap: 7px;
+    color: #87948d;
+}
+.empty-table strong {
+    color: #576a60;
+    font-size: 13px;
+}
+.empty-table span {
+    font-size: 11px;
+}
+.dialog-fields.MuiDialogContent-root {
+    display: grid;
+    gap: 16px;
+    padding-top: 10px;
+}
+.dialog-intro.MuiTypography-root {
+    margin: 0 0 4px;
+    color: #74827b;
+    font-size: 13px;
+    line-height: 1.55;
+}
+.form-grid-two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+.dialog-fields .MuiInputBase-root {
+    font-size: 13px;
+}
+.dialog-fields .MuiInputLabel-root {
+    font-size: 13px;
+}
+.dialog-fields .MuiOutlinedInput-root {
+    min-height: 46px;
+}
+.dialog-fields .MuiOutlinedInput-input {
+    padding: 12px 13px;
+}
+.helper-line {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #87948d;
+    font-size: 11px;
+}
+.dialog-actions.MuiDialogActions-root {
+    gap: 6px;
+    padding: 12px 20px 18px;
+}
+.dialog-actions .MuiButton-root {
+    font-size: 12px;
+    text-transform: none;
+}
+.detail-content.MuiDialogContent-root {
+    display: grid;
+    gap: 19px;
+}
+.detail-guest {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.detail-guest div {
+    display: grid;
+    gap: 3px;
+}
+.detail-guest strong {
+    color: #34483d;
+    font-size: 14px;
+}
+.detail-guest small {
+    color: #87948d;
+    font-size: 11px;
+}
+.large-avatar {
+    width: 44px;
+    height: 44px;
+    font-size: 13px;
+}
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 12px;
+    padding: 15px 0;
+    border-top: 1px solid #edf1ee;
+    border-bottom: 1px solid #edf1ee;
+}
+.detail-grid span {
+    color: #829089;
+    font-size: 11px;
+}
+.detail-grid strong {
+    color: #405248;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.room-filter.MuiFormControl-root {
+    width: 170px;
+}
+.room-filter .MuiOutlinedInput-root {
+    min-height: 42px;
+    background: #fff;
+    font-size: 12px;
+}
+.room-summary-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 13px;
+}
+.room-summary {
+    display: flex;
+    min-height: 85px;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #dfe7e2;
+    border-radius: 10px;
+    background: #fff;
+}
+.room-summary > div {
+    display: grid;
+    gap: 3px;
+}
+.room-summary strong {
+    color: #354b40;
+    font-size: 20px;
+    font-weight: 650;
+}
+.room-summary small {
+    color: #829088;
+    font-size: 11px;
+}
+.rooms-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+.room-card .MuiCardContent-root {
+    padding: 16px;
+}
+.room-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.room-card-icon {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 10px;
+    background: #eff4f0;
+    color: #527a65;
+}
+.room-card-icon.occupied {
+    background: #eaf2fb;
+    color: #4a7199;
+}
+.room-card-icon.cleaning {
+    background: #fbf2e5;
+    color: #9c7035;
+}
+.room-card-icon.maintenance {
+    background: #f3eef7;
+    color: #826899;
+}
+.room-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 15px;
+}
+.room-heading h2.MuiTypography-root {
+    color: #2b4035;
+    font-size: 17px;
+    font-weight: 620;
+}
+.room-heading > div > span {
+    display: block;
+    margin-top: 4px;
+    color: #75847c;
+    font-size: 11px;
+}
+.room-floor {
+    padding: 4px 7px;
+    border-radius: 5px;
+    background: #f4f7f5;
+    color: #7b8982;
+    font-size: 9px;
+    white-space: nowrap;
+}
+.room-details {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 14px;
+    color: #728078;
+    font-size: 10px;
+}
+.room-details span:first-child {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+.room-occupancy {
+    display: flex;
+    min-height: 56px;
+    align-items: center;
+    gap: 9px;
+    margin-top: 14px;
+    padding: 9px;
+    border-top: 1px solid #edf1ee;
+    border-bottom: 1px solid #edf1ee;
+}
+.room-occupancy > div {
+    display: grid;
+    min-width: 0;
+    gap: 3px;
+}
+.room-occupancy strong {
+    overflow: hidden;
+    color: #53645b;
+    font-size: 10px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.room-occupancy small {
+    color: #89958f;
+    font-size: 9px;
+}
+.small-avatar {
+    width: 29px;
+    height: 29px;
+    font-size: 9px;
+}
+.empty-room-icon {
+    display: grid;
+    width: 29px;
+    height: 29px;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 50%;
+    background: #f0f4f1;
+    color: #74877b;
+}
+.room-status-button.MuiButton-root {
+    width: 100%;
+    min-height: 35px;
+    margin-top: 11px;
+    color: #487761;
+    font-size: 10px;
+    text-transform: none;
+}
+.room-status-button.MuiButton-root:hover {
+    background: #f2f7f3;
+}
+.room-status-button.Mui-disabled {
+    color: #87938c;
+}
+.rooms-empty {
+    grid-column: 1 / -1;
+    padding: 55px 15px;
+    border: 1px dashed #d4e0d9;
+    border-radius: 10px;
+    color: #78877f;
+    text-align: center;
+}
+.room-note {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #74837b;
+    font-size: 11px;
+}
+
+.guide-page {
+    gap: 21px;
+}
+.guide-badge.MuiChip-root {
+    border: 1px solid #dce7e0;
+    background: #fff;
+    color: #587364;
+    font-size: 11px;
+}
+.guide-intro.MuiPaper-root {
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    gap: 15px;
+    padding: 20px;
+    border-color: #dce7e0;
+    border-radius: 11px;
+    background: #fff;
+}
+.guide-intro-icon {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 10px;
+    background: #eaf3ee;
+    color: #36775b;
+}
+.guide-intro .eyebrow {
+    margin-bottom: 5px;
+}
+.guide-intro h2.MuiTypography-root {
+    margin-bottom: 6px;
+    color: #284237;
+    font-size: 19px;
+    font-weight: 620;
+}
+.guide-intro p.MuiTypography-root {
+    max-width: 930px;
+    color: #708078;
+    font-size: 14px;
+    line-height: 1.65;
+}
+.guide-toc.MuiPaper-root {
+    padding: 15px 17px;
+    border-color: #dce7e0;
+    border-radius: 10px;
+    background: #fff;
+}
+.toc-title.MuiTypography-root {
+    margin-bottom: 9px;
+    color: #47594f;
+    font-size: 13px;
+    font-weight: 600;
+}
+.guide-toc > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.guide-toc a {
+    padding: 5px 8px;
+    border: 1px solid #d5e4db;
+    border-radius: 5px;
+    color: #3e765d;
+    font-size: 10px;
+    text-decoration: none;
+}
+.guide-toc a:hover {
+    background: #eff6f1;
+}
+.guide-section {
+    scroll-margin-top: 88px;
+    display: grid;
+    gap: 14px;
+}
+.guide-section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.guide-section-title > span {
+    display: grid;
+    width: 35px;
+    height: 35px;
+    place-items: center;
+    border-radius: 9px;
+    background: #eaf3ee;
+    color: #39775d;
+}
+.guide-section-title > div > p.MuiTypography-root {
+    margin-top: 3px;
+    color: #849089;
+    font-size: 11px;
+}
+.guide-workflow-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+.guide-workflow-grid .MuiCard-root {
+    border-color: #dfe8e2;
+    border-radius: 9px;
+    box-shadow: none;
+}
+.guide-workflow-grid .MuiCardContent-root {
+    padding: 16px;
+}
+.workflow-number {
+    display: block;
+    margin-bottom: 8px;
+    color: #559070;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+.guide-workflow-grid h3.MuiTypography-root {
+    color: #344a3e;
+    font-size: 13px;
+    font-weight: 620;
+}
+.guide-workflow-grid p.MuiTypography-root {
+    margin-top: 7px;
+    color: #75827b;
+    font-size: 12px;
+    line-height: 1.6;
+}
+.guide-list-card,
+.function-grid,
+.file-list,
+.limits-grid {
+    display: grid;
+    overflow: hidden;
+    border: 1px solid #dfe8e2;
+    border-radius: 9px;
+    background: #fff;
+}
+.guide-list-card > div {
+    padding: 13px 15px;
+    border-bottom: 1px solid #edf1ee;
+}
+.guide-list-card > div:last-child {
+    border-bottom: 0;
+}
+.guide-list-card strong {
+    color: #42584b;
+    font-size: 11px;
+}
+.guide-list-card p {
+    margin-top: 4px;
+    color: #77857d;
+    font-size: 12px;
+    line-height: 1.55;
+}
+.guide-list-card code,
+.function-grid code,
+.file-list code {
+    padding: 1px 4px;
+    border-radius: 3px;
+    background: #f0f5f1;
+    color: #337156;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 10px;
+}
+.guide-note {
+    color: #839088;
+    font-size: 10px;
+}
+.function-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.function-grid > div {
+    min-height: 90px;
+    padding: 13px 15px;
+    border-right: 1px solid #edf1ee;
+    border-bottom: 1px solid #edf1ee;
+}
+.function-grid > div:nth-child(2n) {
+    border-right: 0;
+}
+.function-grid > div:nth-last-child(-n + 2) {
+    border-bottom: 0;
+}
+.function-grid > div > code {
+    display: inline-block;
+    margin-bottom: 6px;
+    color: #3f765b;
+    font-size: 11px;
+    font-weight: 650;
+}
+.function-grid p {
+    color: #74827a;
+    font-size: 12px;
+    line-height: 1.55;
+}
+.file-list > div {
+    display: grid;
+    grid-template-columns: minmax(210px, 0.8fr) 1.5fr;
+    gap: 15px;
+    padding: 10px 14px;
+    border-bottom: 1px solid #edf1ee;
+}
+.file-list > div:last-child {
+    border-bottom: 0;
+}
+.file-list span {
+    color: #77857d;
+    font-size: 10px;
+    line-height: 1.5;
+}
+.limits-grid {
+    grid-template-columns: 1fr 1fr;
+}
+.limits-grid > div {
+    padding: 14px 15px;
+}
+.limits-grid > div + div {
+    border-left: 1px solid #edf1ee;
+}
+.limits-grid strong {
+    color: #42584b;
+    font-size: 11px;
+}
+.limits-grid p {
+    margin-top: 5px;
+    color: #78857e;
+    font-size: 10px;
+    line-height: 1.55;
+}
+.guide-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 17px 19px;
+    border: 1px solid #d7e6dc;
+    border-radius: 10px;
+    background: #eaf3ee;
+}
+.guide-cta h2.MuiTypography-root {
+    color: #2d4e3c;
+    font-size: 15px;
+    font-weight: 620;
+}
+.guide-cta p.MuiTypography-root {
+    margin-top: 4px;
+    color: #758d7e;
+    font-size: 11px;
+}
+.guide-cta .MuiButton-root {
+    background: #31765a;
+    box-shadow: none;
+    font-size: 11px;
+    text-transform: none;
+    white-space: nowrap;
+}
+.not-found-page {
+    display: grid;
+    min-height: 55vh;
+    align-content: center;
+    justify-items: start;
+    gap: 12px;
+}
+.not-found-page .page-title {
+    max-width: 600px;
+}
+
+@media (max-width: 1100px) {
+    .metric-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .rooms-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .overview-grid,
+    .dashboard-bottom-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media (max-width: 900px) {
+    .arrival-row {
+        grid-template-columns: 38px minmax(130px, 1fr) auto;
+    }
+    .arrival-room {
+        display: none;
+    }
+    .rooms-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .overview-grid,
+    .dashboard-bottom-grid {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 600px) {
+    .page-stack {
+        gap: 19px;
+    }
+    .page-heading-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .page-heading-row > .primary-button,
+    .page-heading-row > .room-filter {
+        align-self: stretch;
+    }
+    .page-heading-row > .room-filter {
+        width: 100%;
+    }
+    .metric-grid {
+        gap: 9px;
+    }
+    .metric-card .MuiCardContent-root {
+        min-height: 110px;
+        flex-direction: column;
+        gap: 8px;
+        padding: 12px;
+    }
+    .metric-icon {
+        width: 33px;
+        height: 33px;
+    }
+    .metric-value.MuiTypography-root {
+        font-size: 21px;
+    }
+    .metric-copy .MuiTypography-body2 {
+        font-size: 10px;
+    }
+    .metric-copy .muted-copy.MuiTypography-root {
+        font-size: 9px;
+    }
+    .panel-card .MuiCardContent-root {
+        padding: 15px;
+    }
+    .section-heading {
+        gap: 8px;
+    }
+    .section-heading h2.MuiTypography-root {
+        font-size: 15px;
+    }
+    .section-heading .text-button {
+        padding-right: 0;
+        font-size: 10px;
+    }
+    .arrival-row {
+        grid-template-columns: 34px minmax(0, 1fr) auto;
+        gap: 8px;
+    }
+    .arrival-row .guest-avatar {
+        width: 32px;
+        height: 32px;
+    }
+    .arrival-guest strong {
+        font-size: 11px;
+    }
+    .arrival-guest span {
+        font-size: 9px;
+    }
+    .table-panel.MuiPaper-root {
+        margin: 0 -4px;
+    }
+    .table-tools {
+        align-items: stretch;
+        flex-wrap: wrap;
+        padding: 12px;
+    }
+    .search-field.MuiTextField-root {
+        min-width: 100%;
+    }
+    .filter-control.MuiFormControl-root {
+        min-width: 0;
+        flex: 1;
+    }
+    .secondary-action.MuiButton-root {
+        flex: 1;
+    }
+    .table-summary {
+        padding: 2px 12px 11px;
+        font-size: 9px;
+    }
+    .reservation-table-wrap.MuiTableContainer-root {
+        overflow-x: auto;
+        overflow-y: visible;
+    }
+    .reservation-table {
+        min-width: 810px;
+    }
+    .reservation-table .MuiTableCell-root {
+        padding: 10px;
+    }
+    .table-footer {
+        padding: 0 12px;
+        font-size: 9px;
+    }
+    .table-footer span:first-child {
+        max-width: 210px;
+    }
+    .form-grid-two {
+        grid-template-columns: 1fr;
+    }
+    .room-summary-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+    .room-summary {
+        min-height: 72px;
+        gap: 9px;
+        padding: 10px;
+    }
+    .room-summary .metric-icon {
+        width: 31px;
+        height: 31px;
+    }
+    .room-summary strong {
+        font-size: 17px;
+    }
+    .room-summary small {
+        font-size: 9px;
+    }
+    .rooms-grid {
+        gap: 9px;
+    }
+    .room-card .MuiCardContent-root {
+        padding: 12px;
+    }
+    .room-card-icon {
+        width: 34px;
+        height: 34px;
+    }
+    .room-heading h2.MuiTypography-root {
+        font-size: 14px;
+    }
+    .room-heading > div > span {
+        font-size: 9px;
+    }
+    .room-details {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        font-size: 9px;
+    }
+    .room-occupancy {
+        gap: 5px;
+        padding: 8px 0;
+    }
+    .room-occupancy strong {
+        font-size: 9px;
+    }
+    .room-occupancy small {
+        font-size: 8px;
+    }
+    .room-status-button.MuiButton-root {
+        padding: 3px 1px;
+        font-size: 9px;
+    }
+    .guide-intro.MuiPaper-root {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+    .guide-intro h2.MuiTypography-root {
+        font-size: 17px;
+    }
+    .guide-workflow-grid,
+    .function-grid,
+    .limits-grid {
+        grid-template-columns: 1fr;
+    }
+    .function-grid > div,
+    .function-grid > div:nth-child(2n),
+    .function-grid > div:nth-last-child(-n + 2) {
+        border-right: 0;
+        border-bottom: 1px solid #edf1ee;
+    }
+    .function-grid > div:last-child {
+        border-bottom: 0;
+    }
+    .file-list > div {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+    .limits-grid > div + div {
+        border-top: 1px solid #edf1ee;
+        border-left: 0;
+    }
+    .guide-cta {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .guide-cta .MuiButton-root {
+        align-self: stretch;
+    }
+}

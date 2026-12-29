@@ -1,0 +1,47 @@
+<!doctype html>
+<!-- File: index.html. Purpose: Provide the document shell and metadata for ClearCents. -->
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- This file supplies the browser document that mounts the ClearCents React app. -->
+        <title>ClearCents | Personal Budget and Expense Tracker</title>
+
+        <!-- Describe the app in browser results and social previews. -->
+        <meta name="description" content="A clear monthly view of income, spending, and category budgets." />
+        <meta name="author" content="Ashish Ranjan" />
+        <meta name="robots" content="index, follow" />
+        <meta name="theme-color" content="#f5f7f4" />
+
+        <!-- Use the shared project-series favicon. -->
+        <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+        <!-- Social previews use the shared preview image from the public folder. -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="ClearCents" />
+        <meta property="og:title" content="ClearCents | Personal Budget and Expense Tracker" />
+        <meta
+            property="og:description"
+            content="A clear monthly view of income, spending, and category budgets."
+        />
+        <meta property="og:image" content="/preview.png" />
+
+        <!-- Keep the same shared preview image for Twitter cards. -->
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="ClearCents | Personal Budget and Expense Tracker" />
+        <meta
+            name="twitter:description"
+            content="A clear monthly view of income, spending, and category budgets."
+        />
+        <meta name="twitter:image" content="/preview.png" />
+    </head>
+
+    <body>
+        <!-- React mounts the visible app inside this element. -->
+        <div id="root"></div>
+
+        <!-- Load the React entry point after the mount element is available. -->
+        <script type="module" src="/src/main.jsx"></script>
+    </body>
+</html>

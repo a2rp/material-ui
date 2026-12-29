@@ -1,0 +1,47 @@
+<!--
+    Frameboard is a fictional campaign and asset review workspace demo.
+    Keep the title, search description, social preview, favicon, and React mount in sync.
+-->
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- Search and browser metadata for the Frameboard demo. -->
+        <meta name="theme-color" content="#f6f6f8" />
+        <meta name="author" content="Ashish Ranjan" />
+        <meta name="robots" content="index, follow" />
+        <meta
+            name="description"
+            content="Frameboard is a creative operations desk demo for coordinating campaigns, reviewing creative assets, and exploring lightweight performance insights."
+        />
+
+        <title>Frameboard | Creative Assets and Campaign Desk</title>
+        <!-- Use the shared project-series browser icon. -->
+        <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+        <!-- Social cards use the shared project-series preview image. -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Frameboard" />
+        <meta property="og:title" content="Frameboard | Creative Assets and Campaign Desk" />
+        <meta
+            property="og:description"
+            content="Coordinate campaign work, review creative assets, and explore lightweight performance insights in one creative desk demo."
+        />
+        <meta property="og:image" content="/preview.png" />
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Frameboard | Creative Assets and Campaign Desk" />
+        <meta
+            name="twitter:description"
+            content="Coordinate campaign work, review creative assets, and explore lightweight performance insights in one creative desk demo."
+        />
+        <meta name="twitter:image" content="/preview.png" />
+    </head>
+    <body>
+        <!-- React mounts the complete client-side workspace in this element. -->
+        <div id="root"></div>
+        <!-- Keep the app entry script pointed at src/main.jsx. -->
+        <script type="module" src="/src/main.jsx"></script>
+    </body>
+</html>

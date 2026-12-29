@@ -1,0 +1,32 @@
+<!-- Purpose: Sets StayDesk's browser metadata and provides the mount point for the React hotel workspace. -->
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- Search and browser metadata describe this hotel operations demo. -->
+        <meta name="theme-color" content="#f5f7f5" />
+        <meta name="author" content="Ashish Ranjan" />
+        <meta name="description" content="StayDesk is a hotel reservations and guest operations desk demo built with React and Material UI." />
+        <meta name="robots" content="index, follow" />
+        <title>StayDesk | Hotel reservations and guest operations</title>
+        <!-- Use only the approved shared favicon and preview image copied into public/. -->
+        <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+        <!-- Open Graph and Twitter metadata share the approved preview.png image. -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="StayDesk" />
+        <meta property="og:title" content="StayDesk | Hotel reservations and guest operations" />
+        <meta property="og:description" content="A clear hotel desk demo for reservations, guest arrivals, room assignments, and housekeeping readiness." />
+        <meta property="og:image" content="/preview.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="StayDesk | Hotel reservations and guest operations" />
+        <meta name="twitter:description" content="A clear hotel desk demo for reservations, guest arrivals, room assignments, and housekeeping readiness." />
+        <meta name="twitter:image" content="/preview.png" />
+    </head>
+    <body>
+        <!-- React mounts the StayDesk app into this element. -->
+        <div id="root"></div>
+        <!-- main.jsx creates the React root and wraps the app in browser routing. -->
+        <script type="module" src="/src/main.jsx"></script>
+    </body>
+</html>
